@@ -67,5 +67,5 @@ Rug 中文定制版 1.2.9 发布：中文界面、自定义地毯/桌面地面�
 ## 用 gh 设置仓库简介与标签
 
 ```bat
-I:\xinagmu\tools\gh.exe repo edit 123ttn/Rug-zh-cn --description "Rug 中文定制版：Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义图片、实时桌面色调匹配、柔韧度调节、中文界面与诊断日志（非官方，基于 thecodeblanks/rug，MIT）。" --add-topic windows --add-topic desktop --add-topic rug --add-topic wallpaper --add-topic desktop-customization --add-topic desktop-icons --add-topic dotnet --add-topic winforms --add-topic csharp --add-topic chinese --add-topic physics --add-topic mit-license
+I:\xinagmu\tools\gh.exe repo edit 123ttn/rug --description "Rug 中文定制版：Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义图片、实时桌面色调匹配、柔韧度调节、中文界面与诊断日志（非官方，基于 thecodeblanks/rug，MIT）。" --add-topic windows --add-topic desktop --add-topic rug --add-topic wallpaper --add-topic desktop-customization --add-topic desktop-icons --add-topic dotnet --add-topic winforms --add-topic csharp --add-topic chinese --add-topic physics --add-topic mit-license
 ```
