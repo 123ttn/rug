@@ -38,8 +38,9 @@ Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义地毯
 ## 下载与运行
 
 1. 从上方链接处下载，并解压压缩包。
-2. 更新版本时先退出 Rug，再运行新的 `Start-Rug.cmd`。
-3. 需要 [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)。
+2. 双击解压目录里的 `Start-Rug.cmd`（首次会复制到本机 `%LOCALAPPDATA%\RugApp` 并启动；以后可给该目录下的 `Rug.exe` 建快捷方式）。
+3. 更新版本时先退出 Rug，再运行新的 `Start-Rug.cmd`。
+4. 需要 [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)。
 
 ## 操作
 
