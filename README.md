@@ -1,19 +1,14 @@
-# Rug 中文定制版（非官方）
+# Rug 中文定制版
 
 [![Download](https://img.shields.io/badge/Download-Rug%20Chinese%201.2.9-2ea44f?style=for-the-badge)](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-win-x64-1.2.9.zip)
 [![Releases](https://img.shields.io/badge/Releases-all%20versions-1f6feb)](https://github.com/123ttn/rug/releases)
 
-Rug 中文定制版是基于 [thecodeblanks/rug](https://github.com/thecodeblanks/rug) v1.1.0（MIT）的**非官方中文定制版**。
-一张有物理效果的地毯铺在 Windows 桌面上，把图标盖住、扫到地毯下；支持用自己的图片作为地毯或桌面地面。
+Rug 中文定制版是基于 [thecodeblanks/rug](https://github.com/thecodeblanks/rug) v1.1.0（MIT）的**中文定制版**。
+Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义地毯和桌面地面图片、实时桌面色调匹配、柔韧度调节、中文界面。
 
 ## 下载
 
 - **安装包（Windows 10/11 x64）**：[Rug-zh-cn-win-x64-1.2.9.zip](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-win-x64-1.2.9.zip)
-- **源码包**：[Rug-zh-cn-1.2.9-source.zip](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-1.2.9-source.zip)
-- **全部版本**：[Releases](https://github.com/123ttn/rug/releases)
-- **运行时**：[.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)
-
-> 直链指向 1.2.9；以后版本请到 Releases 选择。GitHub 下载慢时，可把同一个 zip 镜像到自己的对象存储/CDN 后替换链接。
 
 ## 效果
 
@@ -32,16 +27,12 @@ Rug 中文定制版是基于 [thecodeblanks/rug](https://github.com/thecodeblank
 - 柔韧度：0（硬）～100（软），只改变物理，不重置褶皱。
 - 尺寸调整保留褶皱并按比例缩放；不同长宽比换图按新比例重铺，同比例/调色只换花纹。
 - 图标扫描：扫到地毯下、放回；结果显示在设置窗口。
-- 托盘菜单只有打开/退出，其余在设置窗口。
 - 诊断日志与启动自检（屏幕外位置、Explorer 重启、层级）。
 
 ## 下载与运行
 
-1. 从 Releases 下载 `Rug-zh-cn-win-x64-1.2.9.zip`，解压到**本机磁盘**任意文件夹。
-   - 不要直接从网络共享盘运行：42MB 的 Rug.dll 通过 SMB 加载会很慢。
-2. 双击 `Start-Rug.cmd`。它会把程序复制到 `%LOCALAPPDATA%\RugApp`，再从本机启动。
-   - 以后可以直接给 `%LOCALAPPDATA%\RugApp\Rug.exe` 建桌面快捷方式。
-   - 更新版本时先退出 Rug，再运行新的 `Start-Rug.cmd`。
+1. 从上方链接处下载，并解压 压缩包。
+2. 更新版本时先退出 Rug，再运行新的 `Start-Rug.cmd`。
 3. 需要 [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)。
 
 ## 操作
@@ -53,7 +44,7 @@ Rug 中文定制版是基于 [thecodeblanks/rug](https://github.com/thecodeblank
 ## 已知限制
 
 - 只覆盖主显示器。
-- Wallpaper Engine 等动态壁纸程序会盖住“桌面地面”。
+- Wallpaper Engine 等动态壁纸程序会盖住“桌面地面”，使得“桌面地面”无效，如果需要使用“桌面地面”，请先关闭Wallpaper Engine 等动态壁纸。
 - 程序未签名，个别安全软件首次运行可能提示。
 - 柔韧度通过调整原生布料参数实现；替换原生组件后滑杆可能自动禁用。
 
@@ -62,7 +53,8 @@ Rug 中文定制版是基于 [thecodeblanks/rug](https://github.com/thecodeblank
 1. 任务管理器结束所有 `Rug.exe`，再启动。
 2. 看托盘图标；没有 = 程序已退出。
 3. 设置窗口里可“重新落下”“居中”。
-4. “诊断信息…”会打开 `%AppData%\Rugug.log`，包含系统、屏幕、overlay 层级等信息。
+4. “诊断信息…”会打开 `%AppData%\Rug
+ug.log`，包含系统、屏幕、overlay 层级等信息。
 5. 图标扫描无效时，检查是否开启了“自动排列图标”。
 
 ## 构建
