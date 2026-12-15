@@ -1,6 +1,6 @@
 # Rug 中文定制版
 
-[![Download](https://img.shields.io/badge/Download-Rug%20Chinese%201.2.9-2ea44f?style=for-the-badge)](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-win-x64-1.2.9.zip)
+[![Download](https://img.shields.io/badge/Download-Rug%20Chinese%201.2.10-2ea44f?style=for-the-badge)](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-win-x64-1.2.10.zip)
 [![Releases](https://img.shields.io/badge/Releases-all%20versions-1f6feb)](https://github.com/123ttn/rug/releases)
 
 Rug 中文定制版是基于 [thecodeblanks/rug](https://github.com/thecodeblanks/rug) v1.1.0（MIT）的**中文定制版**。
@@ -8,7 +8,7 @@ Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义地毯
 
 ## 下载
 
-- **安装包（Windows 10/11 x64）**：[Rug-zh-cn-win-x64-1.2.9.zip](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-win-x64-1.2.9.zip)
+- **安装包（Windows 10/11 x64）**：[Rug-zh-cn-win-x64-1.2.10.zip](https://github.com/123ttn/rug/releases/latest/download/Rug-zh-cn-win-x64-1.2.10.zip)
 
 ## 效果
 
@@ -32,7 +32,7 @@ Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义地毯
 - 色调匹配：实时读取桌面（Wallpaper Engine / 幻灯片 / 纯色都支持），柔和贴近；可调柔和度、关闭自动跟随。
 - 柔韧度：0（硬）～100（软），只改变物理，不重置褶皱。
 - 尺寸调整保留褶皱并按比例缩放；不同长宽比换图按新比例重铺，同比例/调色只换花纹。
-- 图标扫描：扫到地毯下、放回；结果显示在设置窗口。
+- 图标扫描：按地毯实际轮廓把图标放到布料下（旋转、垂坠时也能全部藏住），可一键放回原位；结果显示在设置窗口。
 - 诊断日志与启动自检（屏幕外位置、Explorer 重启、层级）。
 
 ## 下载与运行
@@ -47,6 +47,7 @@ Windows 桌面物理地毯，可把图标扫到地毯下；支持自定义地毯
 - 拖动地毯任意一边可掀开；滚轮旋转；Alt+滚轮缩放；按住 Alt 拖动角点可旋转/缩放。
 - 设置窗口里的滑杆只有拖动滑块才调整；滚轮用于滚动页面。
 - 扫图标前请在桌面右键 → 查看 → 取消“自动排列图标”。
+- 扫描时会临时关闭桌面的“对齐到网格”让图标都能藏到地毯下，点“把图标放回去”时自动恢复。
 
 ## 已知限制
 

@@ -368,10 +368,19 @@ internal static class Overlay
     {
         var bounds = new float[4];
         rug_get_bounds(bounds);
+        // Snapshot the actual draped cloth on the render thread; the sweep places icons inside its real outline.
+        float[] clothPoints = Array.Empty<float>();
+        int vertexCount = rug_point_count();
+        if (vertexCount > 0)
+        {
+            var points = new float[vertexCount * 3];
+            if (rug_get_points(points, vertexCount) == vertexCount) clothPoints = points;
+        }
         IntPtr host = _host;
+        int width = _width, height = _height;
         Task.Run(() =>
         {
-            string? message = IconPile.Pile(host, _width, _height, bounds);
+            string? message = IconPile.Pile(host, width, height, clothPoints, bounds);
             Diagnostics.Write("icon sweep: " + (message ?? "ok"));
             Report(message);
             IconPileMessage?.Invoke(message ?? Loc.IconSweepDone);
